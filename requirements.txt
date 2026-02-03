@@ -1,0 +1,6 @@
+telethon
+python-telegram-bot[job-queue]==20.*
+qrcode[pil]
+Pillow
+openpyxl
+reportlab
